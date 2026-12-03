@@ -1,5 +1,5 @@
 ## Category: Utils by Naeriam
-## Interface: 120105
+## Interface: 120107
 ## X-Curse-Project-ID: 333502
 ## Title: Community |cFF8B008Bto Raid|r
 ## Author: Velhari-LosErrantes EU
