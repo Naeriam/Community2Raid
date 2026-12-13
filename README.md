@@ -10,3 +10,9 @@ You can download this addon from:  https://www.curseforge.com/wow/addons/communi
 ## Considerations
 Take into account that you will only be able to run as many invitations as empty places in your group! 
 If your entire first invitation wave is rejected, maybe you will need to manually create a group before trying mass invitation again.
+
+## Support
+
+If this addon has been useful to you, you can say thanks with a coffee! ☕
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/naeriam)
